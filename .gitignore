@@ -1,0 +1,4 @@
+/config/env.php
+/uploads/*
+!/uploads/.htaccess
+!/uploads/index.php
